@@ -1,0 +1,1152 @@
+{
+  "sionna": "2.1.0",
+  "mitsuba": "3.9.1",
+  "backend": "cuda_ad_mono_polarized",
+  "samples_per_tx": 32000,
+  "carrier_hz": 78500000000.0,
+  "config": {
+    "action": "still",
+    "seat": "right",
+    "mount": "mirror",
+    "tilt": 16.0,
+    "samples": 32000,
+    "seed": 85,
+    "material": "nominal",
+    "windows": 11
+  },
+  "audits": [
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 0
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 5
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 10
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 14
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 19
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 24
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 29
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 34
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 38
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 43
+    },
+    {
+      "native_valid": 2465,
+      "discarded_human_mesh_wedges": 8,
+      "path_counts": [
+        1246,
+        40,
+        17
+      ],
+      "max_delay_residual_m": 1.0679995137152787e-06,
+      "max_derivative_residual_m_s": 0.0,
+      "examples": [
+        {
+          "family": "body_only",
+          "xyz": [
+            [
+              0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.2915886640548706,
+              0.6862204074859619,
+              0.8648732304573059
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "S",
+              "object": "occupant"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.5872143507003784,
+          "tx": 3,
+          "rx": 4
+        },
+        {
+          "family": "body_and_cabin",
+          "xyz": [
+            [
+              -0.003819012203821656,
+              -0.78,
+              1.4
+            ],
+            [
+              0.40493717789649963,
+              0.6357950568199158,
+              0.9417958855628967
+            ],
+            [
+              0.27718299627304077,
+              0.9790944457054138,
+              0.8060424327850342
+            ],
+            [
+              0.002864259152866242,
+              -0.78,
+              1.4
+            ]
+          ],
+          "interactions": [
+            {
+              "mechanism": "R",
+              "object": "occupant"
+            },
+            {
+              "mechanism": "S",
+              "object": "seat_back_4"
+            }
+          ],
+          "hz": -0.0,
+          "equivalent_range_m": 1.9053393602371216,
+          "tx": 1,
+          "rx": 4
+        }
+      ],
+      "interaction_counts": {
+        "cabin": {
+          "R": 438,
+          "S": 520,
+          "T": 48,
+          "D": 678
+        },
+        "body_only": {
+          "R": 4,
+          "S": 40,
+          "T": 0,
+          "D": 0
+        },
+        "body_and_cabin": {
+          "R": 17,
+          "S": 17,
+          "T": 4,
+          "D": 0
+        }
+      },
+      "frame": 48
+    }
+  ]
+}

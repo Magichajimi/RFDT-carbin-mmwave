@@ -1,0 +1,330 @@
+{
+  "metrics": {
+    "roof": {
+      "raw_direct": {
+        "correct": 17,
+        "total": 18,
+        "median_xy_cm": 16.20349940015771,
+        "median_x_cm": 8.877211183697455,
+        "p90_xy_cm": 28.171379288395666,
+        "seats": {
+          "right": 6,
+          "center": 6,
+          "left": 5
+        }
+      },
+      "subtracted_direct": {
+        "correct": 17,
+        "total": 18,
+        "median_xy_cm": 19.183272819945476,
+        "median_x_cm": 11.085173654524883,
+        "p90_xy_cm": 32.99125734407113,
+        "seats": {
+          "right": 6,
+          "center": 6,
+          "left": 5
+        }
+      },
+      "subtracted_rds": {
+        "correct": 17,
+        "total": 18,
+        "median_xy_cm": 17.727166191716687,
+        "median_x_cm": 10.271360116700324,
+        "p90_xy_cm": 28.12458840011498,
+        "seats": {
+          "right": 6,
+          "center": 6,
+          "left": 5
+        }
+      },
+      "wrong_rds": {
+        "correct": 17,
+        "total": 18,
+        "median_xy_cm": 19.18229373415737,
+        "median_x_cm": 11.092815114138277,
+        "p90_xy_cm": 32.930864942720966,
+        "seats": {
+          "right": 6,
+          "center": 6,
+          "left": 5
+        }
+      },
+      "paired_direct": {
+        "correct": 17,
+        "total": 18,
+        "median_xy_cm": 16.195632735217224,
+        "median_x_cm": 8.919858396516739,
+        "p90_xy_cm": 28.16348665478109,
+        "seats": {
+          "right": 6,
+          "center": 6,
+          "left": 5
+        }
+      },
+      "paired_rds": {
+        "correct": 17,
+        "total": 18,
+        "median_xy_cm": 16.19591682208819,
+        "median_x_cm": 10.266643865328623,
+        "p90_xy_cm": 28.127316426719933,
+        "seats": {
+          "right": 6,
+          "center": 6,
+          "left": 5
+        }
+      },
+      "predicted_seat_anchor": {
+        "correct": 17,
+        "total": 18,
+        "median_xy_cm": 10.624391930467421,
+        "median_x_cm": 8.0,
+        "p90_xy_cm": 12.13433421373256,
+        "seats": {
+          "right": 6,
+          "center": 6,
+          "left": 5
+        }
+      }
+    },
+    "mirror": {
+      "raw_direct": {
+        "correct": 5,
+        "total": 18,
+        "median_xy_cm": 51.320374893760786,
+        "median_x_cm": 43.48283783791747,
+        "p90_xy_cm": 67.47496312491059,
+        "seats": {
+          "right": 0,
+          "center": 5,
+          "left": 0
+        }
+      },
+      "subtracted_direct": {
+        "correct": 16,
+        "total": 18,
+        "median_xy_cm": 22.12455829895185,
+        "median_x_cm": 9.770844613129766,
+        "p90_xy_cm": 33.86639218597822,
+        "seats": {
+          "right": 4,
+          "center": 6,
+          "left": 6
+        }
+      },
+      "subtracted_rds": {
+        "correct": 16,
+        "total": 18,
+        "median_xy_cm": 22.248470435920098,
+        "median_x_cm": 10.01619618732574,
+        "p90_xy_cm": 33.45028892945264,
+        "seats": {
+          "right": 4,
+          "center": 6,
+          "left": 6
+        }
+      },
+      "wrong_rds": {
+        "correct": 15,
+        "total": 18,
+        "median_xy_cm": 23.929641155530945,
+        "median_x_cm": 11.716373448919773,
+        "p90_xy_cm": 36.32050264303304,
+        "seats": {
+          "right": 4,
+          "center": 6,
+          "left": 5
+        }
+      },
+      "paired_direct": {
+        "correct": 15,
+        "total": 18,
+        "median_xy_cm": 23.183012962101905,
+        "median_x_cm": 9.511545467950757,
+        "p90_xy_cm": 34.8275825150031,
+        "seats": {
+          "right": 4,
+          "center": 6,
+          "left": 5
+        }
+      },
+      "paired_rds": {
+        "correct": 16,
+        "total": 18,
+        "median_xy_cm": 22.259329812251476,
+        "median_x_cm": 10.11269191369372,
+        "p90_xy_cm": 31.804369792450167,
+        "seats": {
+          "right": 5,
+          "center": 6,
+          "left": 5
+        }
+      },
+      "predicted_seat_anchor": {
+        "correct": 16,
+        "total": 18,
+        "median_xy_cm": 10.624391930467421,
+        "median_x_cm": 8.0,
+        "p90_xy_cm": 25.25259873917334,
+        "seats": {
+          "right": 4,
+          "center": 6,
+          "left": 6
+        }
+      }
+    },
+    "both": {
+      "raw_direct": {
+        "correct": 22,
+        "total": 36,
+        "median_xy_cm": 27.007645494828076,
+        "median_x_cm": 18.013597876463688,
+        "p90_xy_cm": 62.08822347219507,
+        "seats": {
+          "right": 6,
+          "center": 11,
+          "left": 5
+        }
+      },
+      "subtracted_direct": {
+        "correct": 33,
+        "total": 36,
+        "median_xy_cm": 21.34155638538305,
+        "median_x_cm": 10.25173485850135,
+        "p90_xy_cm": 33.994981085392176,
+        "seats": {
+          "right": 10,
+          "center": 12,
+          "left": 11
+        }
+      },
+      "subtracted_rds": {
+        "correct": 33,
+        "total": 36,
+        "median_xy_cm": 20.66210075137625,
+        "median_x_cm": 10.01619618732574,
+        "p90_xy_cm": 30.456800917939184,
+        "seats": {
+          "right": 10,
+          "center": 12,
+          "left": 11
+        }
+      },
+      "wrong_rds": {
+        "correct": 32,
+        "total": 36,
+        "median_xy_cm": 22.071088961219232,
+        "median_x_cm": 11.092815114138277,
+        "p90_xy_cm": 35.331044973601806,
+        "seats": {
+          "right": 10,
+          "center": 12,
+          "left": 10
+        }
+      },
+      "paired_direct": {
+        "correct": 32,
+        "total": 36,
+        "median_xy_cm": 20.014480370123124,
+        "median_x_cm": 9.511545467950757,
+        "p90_xy_cm": 31.55623423649326,
+        "seats": {
+          "right": 10,
+          "center": 12,
+          "left": 10
+        }
+      },
+      "paired_rds": {
+        "correct": 33,
+        "total": 36,
+        "median_xy_cm": 20.0981407926093,
+        "median_x_cm": 10.11269191369372,
+        "p90_xy_cm": 31.499752495299546,
+        "seats": {
+          "right": 11,
+          "center": 12,
+          "left": 10
+        }
+      },
+      "predicted_seat_anchor": {
+        "correct": 33,
+        "total": 36,
+        "median_xy_cm": 10.624391930467421,
+        "median_x_cm": 8.0,
+        "p90_xy_cm": 12.13433421373256,
+        "seats": {
+          "right": 10,
+          "center": 12,
+          "left": 11
+        }
+      }
+    }
+  },
+  "audit": {
+    "roof": {
+      "negative": {
+        "raw_direct": {
+          "empty_max_db": -106.93411082313104,
+          "person_min_db": -97.36924699837174
+        },
+        "subtracted_direct": {
+          "empty_max_db": -110.40475965039181,
+          "person_min_db": -97.3779644709721
+        },
+        "subtracted_rds": {
+          "empty_max_db": -110.79705196347318,
+          "person_min_db": -97.38807417615459
+        },
+        "wrong_rds": {
+          "empty_max_db": -110.88556305175346,
+          "person_min_db": -97.32370822040396
+        }
+      },
+      "map_counts": [
+        8183,
+        8303,
+        8512,
+        8512
+      ],
+      "version": [
+        "2.1.0",
+        "3.9.1"
+      ],
+      "samples": 32000,
+      "shape": 1216,
+      "cabin_difference_vs_body_db": -11.114991199005194
+    },
+    "mirror": {
+      "negative": {
+        "raw_direct": {
+          "empty_max_db": -81.91976757794039,
+          "person_min_db": -96.83577886186812
+        },
+        "subtracted_direct": {
+          "empty_max_db": -108.6922073912781,
+          "person_min_db": -104.00314949122935
+        },
+        "subtracted_rds": {
+          "empty_max_db": -108.64169322260906,
+          "person_min_db": -103.6690624094378
+        },
+        "wrong_rds": {
+          "empty_max_db": -108.25800532128144,
+          "person_min_db": -104.00905680138013
+        }
+      },
+      "map_counts": [
+        6887,
+        8415,
+        8512,
+        8436
+      ],
+      "version": [
+        "2.1.0",
+        "3.9.1"
+      ],
+      "samples": 32000,
+      "shape": 1216,
+      "cabin_difference_vs_body_db": -2.4723920542427296
+    }
+  }
+}

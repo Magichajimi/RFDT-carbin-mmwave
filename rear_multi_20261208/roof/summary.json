@@ -1,0 +1,787 @@
+{
+  "mount": "roof",
+  "tilt_deg": 50,
+  "samples_per_tx": 16000,
+  "map_samples_per_antenna": 8192,
+  "sionna": "2.1.0",
+  "mitsuba": "3.9.1",
+  "backend": "cuda_ad_mono_polarized",
+  "calibration_seed": 85,
+  "test_seed": 117,
+  "calibration": {
+    "cal_left": {
+      "left": [
+        0.35,
+        1.9,
+        57
+      ]
+    },
+    "cal_center": {
+      "center": [
+        0.45,
+        1.85,
+        60
+      ]
+    },
+    "cal_right": {
+      "right": [
+        0.4,
+        1.8,
+        54
+      ]
+    }
+  },
+  "test": {
+    "two_left": [
+      [
+        "left",
+        "right"
+      ],
+      {
+        "left": [
+          0.25,
+          1.8,
+          49
+        ]
+      }
+    ],
+    "two_both": [
+      [
+        "left",
+        "right"
+      ],
+      {
+        "left": [
+          0.3,
+          2.1,
+          61
+        ],
+        "right": [
+          0.68,
+          1.8,
+          48
+        ]
+      }
+    ],
+    "three_one": [
+      [
+        "left",
+        "center",
+        "right"
+      ],
+      {
+        "right": [
+          0.4,
+          2.2,
+          64
+        ]
+      }
+    ],
+    "three_staggered": [
+      [
+        "left",
+        "center",
+        "right"
+      ],
+      {
+        "left": [
+          0.15,
+          1.2,
+          47
+        ],
+        "center": [
+          0.9,
+          1.4,
+          59
+        ],
+        "right": [
+          1.6,
+          1.3,
+          54
+        ]
+      }
+    ],
+    "three_overlap": [
+      [
+        "left",
+        "center",
+        "right"
+      ],
+      {
+        "left": [
+          0.32,
+          2.1,
+          62
+        ],
+        "center": [
+          0.38,
+          2.0,
+          46
+        ],
+        "right": [
+          0.3,
+          2.0,
+          55
+        ]
+      }
+    ],
+    "three_still": [
+      [
+        "left",
+        "center",
+        "right"
+      ],
+      {}
+    ]
+  },
+  "truth_speed_threshold_m_s": 0.1,
+  "dynamic_snr_db": 25.0,
+  "reference_power": 2.5546697847702126e-12,
+  "noise_power": 8.078575189486006e-15,
+  "calibration_windows": 39,
+  "test_windows": 78,
+  "test_active_labels": 58,
+  "results": {
+    "direct": {
+      "total": {
+        "tp": 49,
+        "fp": 16,
+        "fn": 9,
+        "tn": 160,
+        "precision": 0.7538461538461538,
+        "recall": 0.8448275862068966,
+        "f1": 0.7967479674796748,
+        "exact_windows": 55,
+        "windows": 78,
+        "empty_seat_fp": 1,
+        "empty_seat_labels": 26,
+        "all_active_recovered": {
+          "1": {
+            "windows": 23,
+            "recovered": 20
+          },
+          "2": {
+            "windows": 10,
+            "recovered": 8
+          },
+          "3": {
+            "windows": 5,
+            "recovered": 1
+          }
+        }
+      },
+      "by_seat": {
+        "left": {
+          "tp": 21,
+          "fp": 4,
+          "fn": 4,
+          "tn": 49,
+          "precision": 0.84,
+          "recall": 0.84,
+          "f1": 0.84,
+          "exact_windows": 70,
+          "windows": 78
+        },
+        "center": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 5,
+          "tn": 63,
+          "precision": 0.7,
+          "recall": 0.5833333333333334,
+          "f1": 0.6363636363636364,
+          "exact_windows": 70,
+          "windows": 78
+        },
+        "right": {
+          "tp": 21,
+          "fp": 9,
+          "fn": 0,
+          "tn": 48,
+          "precision": 0.7,
+          "recall": 1.0,
+          "f1": 0.8235294117647058,
+          "exact_windows": 69,
+          "windows": 78
+        }
+      },
+      "by_case": {
+        "three_one": {
+          "tp": 6,
+          "fp": 4,
+          "fn": 0,
+          "tn": 29,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75,
+          "exact_windows": 9,
+          "windows": 13
+        },
+        "three_overlap": {
+          "tp": 14,
+          "fp": 2,
+          "fn": 6,
+          "tn": 17,
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7777777777777778,
+          "exact_windows": 6,
+          "windows": 13
+        },
+        "three_staggered": {
+          "tp": 13,
+          "fp": 7,
+          "fn": 1,
+          "tn": 18,
+          "precision": 0.65,
+          "recall": 0.9285714285714286,
+          "f1": 0.7647058823529411,
+          "exact_windows": 6,
+          "windows": 13
+        },
+        "three_still": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 39,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_windows": 13,
+          "windows": 13
+        },
+        "two_both": {
+          "tp": 11,
+          "fp": 2,
+          "fn": 1,
+          "tn": 25,
+          "precision": 0.8461538461538461,
+          "recall": 0.9166666666666666,
+          "f1": 0.88,
+          "exact_windows": 10,
+          "windows": 13
+        },
+        "two_left": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "tn": 32,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334,
+          "exact_windows": 11,
+          "windows": 13
+        }
+      },
+      "threshold": [
+        4.7699989603074895e-14,
+        3.799424465515351e-13,
+        4.834511255790239e-14
+      ],
+      "calibration_gain": [
+        2.7401802246595956e-13,
+        4.300884023184906e-13,
+        1.2851301402989568e-13
+      ],
+      "spillover": [
+        [
+          1.0,
+          0.11104949585085594,
+          0.035959589618981415
+        ],
+        [
+          0.6878843000797472,
+          1.0,
+          0.21994337505252096
+        ],
+        [
+          0.20908893316805377,
+          2.055170199283311,
+          1.0
+        ]
+      ],
+      "spillover_condition": 13.851837138471986
+    },
+    "direct_unmix": {
+      "total": {
+        "tp": 47,
+        "fp": 11,
+        "fn": 11,
+        "tn": 165,
+        "precision": 0.8103448275862069,
+        "recall": 0.8103448275862069,
+        "f1": 0.8103448275862069,
+        "exact_windows": 59,
+        "windows": 78,
+        "empty_seat_fp": 0,
+        "empty_seat_labels": 26,
+        "all_active_recovered": {
+          "1": {
+            "windows": 23,
+            "recovered": 21
+          },
+          "2": {
+            "windows": 10,
+            "recovered": 6
+          },
+          "3": {
+            "windows": 5,
+            "recovered": 0
+          }
+        }
+      },
+      "by_seat": {
+        "left": {
+          "tp": 21,
+          "fp": 4,
+          "fn": 4,
+          "tn": 49,
+          "precision": 0.84,
+          "recall": 0.84,
+          "f1": 0.84,
+          "exact_windows": 70,
+          "windows": 78
+        },
+        "center": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 5,
+          "tn": 65,
+          "precision": 0.875,
+          "recall": 0.5833333333333334,
+          "f1": 0.7,
+          "exact_windows": 72,
+          "windows": 78
+        },
+        "right": {
+          "tp": 19,
+          "fp": 6,
+          "fn": 2,
+          "tn": 51,
+          "precision": 0.76,
+          "recall": 0.9047619047619048,
+          "f1": 0.8260869565217391,
+          "exact_windows": 70,
+          "windows": 78
+        }
+      },
+      "by_case": {
+        "three_one": {
+          "tp": 6,
+          "fp": 2,
+          "fn": 0,
+          "tn": 31,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571,
+          "exact_windows": 11,
+          "windows": 13
+        },
+        "three_overlap": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 6,
+          "tn": 18,
+          "precision": 0.9333333333333333,
+          "recall": 0.7,
+          "f1": 0.8,
+          "exact_windows": 7,
+          "windows": 13
+        },
+        "three_staggered": {
+          "tp": 12,
+          "fp": 5,
+          "fn": 2,
+          "tn": 20,
+          "precision": 0.7058823529411765,
+          "recall": 0.8571428571428571,
+          "f1": 0.7741935483870968,
+          "exact_windows": 7,
+          "windows": 13
+        },
+        "three_still": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 39,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_windows": 13,
+          "windows": 13
+        },
+        "two_both": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 2,
+          "tn": 25,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334,
+          "exact_windows": 10,
+          "windows": 13
+        },
+        "two_left": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "tn": 32,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334,
+          "exact_windows": 11,
+          "windows": 13
+        }
+      },
+      "threshold": [
+        0.11167364807283332,
+        0.563679288909704,
+        0.10939606223529427
+      ],
+      "calibration_gain": [
+        2.7401802246595956e-13,
+        4.300884023184906e-13,
+        1.2851301402989568e-13
+      ],
+      "spillover": [
+        [
+          1.0,
+          0.11104949585085594,
+          0.035959589618981415
+        ],
+        [
+          0.6878843000797472,
+          1.0,
+          0.21994337505252096
+        ],
+        [
+          0.20908893316805377,
+          2.055170199283311,
+          1.0
+        ]
+      ],
+      "spillover_condition": 13.851837138471986
+    },
+    "rds": {
+      "total": {
+        "tp": 49,
+        "fp": 16,
+        "fn": 9,
+        "tn": 160,
+        "precision": 0.7538461538461538,
+        "recall": 0.8448275862068966,
+        "f1": 0.7967479674796748,
+        "exact_windows": 55,
+        "windows": 78,
+        "empty_seat_fp": 1,
+        "empty_seat_labels": 26,
+        "all_active_recovered": {
+          "1": {
+            "windows": 23,
+            "recovered": 20
+          },
+          "2": {
+            "windows": 10,
+            "recovered": 8
+          },
+          "3": {
+            "windows": 5,
+            "recovered": 1
+          }
+        }
+      },
+      "by_seat": {
+        "left": {
+          "tp": 21,
+          "fp": 4,
+          "fn": 4,
+          "tn": 49,
+          "precision": 0.84,
+          "recall": 0.84,
+          "f1": 0.84,
+          "exact_windows": 70,
+          "windows": 78
+        },
+        "center": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 5,
+          "tn": 63,
+          "precision": 0.7,
+          "recall": 0.5833333333333334,
+          "f1": 0.6363636363636364,
+          "exact_windows": 70,
+          "windows": 78
+        },
+        "right": {
+          "tp": 21,
+          "fp": 9,
+          "fn": 0,
+          "tn": 48,
+          "precision": 0.7,
+          "recall": 1.0,
+          "f1": 0.8235294117647058,
+          "exact_windows": 69,
+          "windows": 78
+        }
+      },
+      "by_case": {
+        "three_one": {
+          "tp": 6,
+          "fp": 4,
+          "fn": 0,
+          "tn": 29,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75,
+          "exact_windows": 9,
+          "windows": 13
+        },
+        "three_overlap": {
+          "tp": 14,
+          "fp": 2,
+          "fn": 6,
+          "tn": 17,
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7777777777777778,
+          "exact_windows": 6,
+          "windows": 13
+        },
+        "three_staggered": {
+          "tp": 13,
+          "fp": 7,
+          "fn": 1,
+          "tn": 18,
+          "precision": 0.65,
+          "recall": 0.9285714285714286,
+          "f1": 0.7647058823529411,
+          "exact_windows": 6,
+          "windows": 13
+        },
+        "three_still": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 39,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_windows": 13,
+          "windows": 13
+        },
+        "two_both": {
+          "tp": 11,
+          "fp": 2,
+          "fn": 1,
+          "tn": 25,
+          "precision": 0.8461538461538461,
+          "recall": 0.9166666666666666,
+          "f1": 0.88,
+          "exact_windows": 10,
+          "windows": 13
+        },
+        "two_left": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "tn": 32,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334,
+          "exact_windows": 11,
+          "windows": 13
+        }
+      },
+      "threshold": [
+        4.748997124460677e-14,
+        3.7720690413141586e-13,
+        4.815349436323622e-14
+      ],
+      "calibration_gain": [
+        2.729760132936924e-13,
+        4.2722093278131417e-13,
+        1.2775618434221597e-13
+      ],
+      "spillover": [
+        [
+          1.0,
+          0.1112225464725248,
+          0.03629987466930259
+        ],
+        [
+          0.6837168770150484,
+          1.0,
+          0.21993907258759582
+        ],
+        [
+          0.2091308776687798,
+          2.0516345680497396,
+          1.0
+        ]
+      ],
+      "spillover_condition": 13.76291743519156
+    },
+    "rds_unmix": {
+      "total": {
+        "tp": 47,
+        "fp": 11,
+        "fn": 11,
+        "tn": 165,
+        "precision": 0.8103448275862069,
+        "recall": 0.8103448275862069,
+        "f1": 0.8103448275862069,
+        "exact_windows": 59,
+        "windows": 78,
+        "empty_seat_fp": 0,
+        "empty_seat_labels": 26,
+        "all_active_recovered": {
+          "1": {
+            "windows": 23,
+            "recovered": 21
+          },
+          "2": {
+            "windows": 10,
+            "recovered": 6
+          },
+          "3": {
+            "windows": 5,
+            "recovered": 0
+          }
+        }
+      },
+      "by_seat": {
+        "left": {
+          "tp": 21,
+          "fp": 4,
+          "fn": 4,
+          "tn": 49,
+          "precision": 0.84,
+          "recall": 0.84,
+          "f1": 0.84,
+          "exact_windows": 70,
+          "windows": 78
+        },
+        "center": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 5,
+          "tn": 65,
+          "precision": 0.875,
+          "recall": 0.5833333333333334,
+          "f1": 0.7,
+          "exact_windows": 72,
+          "windows": 78
+        },
+        "right": {
+          "tp": 19,
+          "fp": 6,
+          "fn": 2,
+          "tn": 51,
+          "precision": 0.76,
+          "recall": 0.9047619047619048,
+          "f1": 0.8260869565217391,
+          "exact_windows": 70,
+          "windows": 78
+        }
+      },
+      "by_case": {
+        "three_one": {
+          "tp": 6,
+          "fp": 2,
+          "fn": 0,
+          "tn": 31,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571,
+          "exact_windows": 11,
+          "windows": 13
+        },
+        "three_overlap": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 6,
+          "tn": 18,
+          "precision": 0.9333333333333333,
+          "recall": 0.7,
+          "f1": 0.8,
+          "exact_windows": 7,
+          "windows": 13
+        },
+        "three_staggered": {
+          "tp": 12,
+          "fp": 5,
+          "fn": 2,
+          "tn": 20,
+          "precision": 0.7058823529411765,
+          "recall": 0.8571428571428571,
+          "f1": 0.7741935483870968,
+          "exact_windows": 7,
+          "windows": 13
+        },
+        "three_still": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 39,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_windows": 13,
+          "windows": 13
+        },
+        "two_both": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 2,
+          "tn": 25,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334,
+          "exact_windows": 10,
+          "windows": 13
+        },
+        "two_left": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "tn": 32,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334,
+          "exact_windows": 11,
+          "windows": 13
+        }
+      },
+      "threshold": [
+        0.11201894619666541,
+        0.5666260600175688,
+        0.11044189101614885
+      ],
+      "calibration_gain": [
+        2.729760132936924e-13,
+        4.2722093278131417e-13,
+        1.2775618434221597e-13
+      ],
+      "spillover": [
+        [
+          1.0,
+          0.1112225464725248,
+          0.03629987466930259
+        ],
+        [
+          0.6837168770150484,
+          1.0,
+          0.21993907258759582
+        ],
+        [
+          0.2091308776687798,
+          2.0516345680497396,
+          1.0
+        ]
+      ],
+      "spillover_condition": 13.76291743519156
+    }
+  },
+  "max_trace_delay_residual_m": 1.1033777909119635e-06
+}
